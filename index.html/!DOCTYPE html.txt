@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drink Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Drink</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Bold Taste</h2>
+    <p>Try something new</p>
+    <button>Explore</button>
+  </section>
+
+  <section class="products">
+    <div class="card">Drink 1</div>
+    <div class="card">Drink 2</div>
+    <div class="card">Drink 3</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
